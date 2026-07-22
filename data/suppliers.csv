@@ -1,0 +1,21 @@
+supplier_id,supplier_name,region,on_time_delivery_pct,quality_defect_rate_pct,avg_lead_time_days,risk_tier,contract_value_gbp
+SUP-001,Atlas Components Ltd,Mexico,84.2,0.6,41,High,1978434
+SUP-002,Northbridge Metals,China,92.3,0.79,43,Medium,429989
+SUP-003,Volt Electronics Co,Vietnam,84.3,0.99,30,Medium,2562667
+SUP-004,Meridian Packaging,Mexico,84.3,0.38,9,Low,93585
+SUP-005,Cascade Textiles,Poland,89.9,1.78,11,Low,1469945
+SUP-006,Ironforge Fabrication,India,72.7,0.32,10,Low,2211196
+SUP-007,Solaris Plastics,Vietnam,74.2,0.28,14,Medium,2589448
+SUP-008,Harbor Freight Parts,Vietnam,83.5,1.16,36,Low,159556
+SUP-009,Kestrel Circuits,Mexico,79.9,1.69,35,Low,1625557
+SUP-010,Bluepeak Logistics Supply,Germany,90.5,1.14,25,Low,2111083
+SUP-011,Granite Industrial,Poland,80.7,0.91,26,High,2914747
+SUP-012,Wren & Co Materials,Mexico,76.7,0.78,39,Low,250235
+SUP-013,Delta Precision Tools,Poland,99.5,0.68,37,Medium,2173091
+SUP-014,Orbit Chemical Supply,Poland,86.2,2.06,42,Medium,2059021
+SUP-015,Falcon Sheet Metal,India,88.5,1.27,24,Low,1251482
+SUP-016,Amber Foam Products,Vietnam,76.6,0.73,29,Medium,592335
+SUP-017,Redstone Fasteners,China,83.6,0.56,37,Medium,125766
+SUP-018,Pinecrest Rubber,India,88.9,1.55,3,Low,2556075
+SUP-019,Summit Wire Works,India,78.8,2.03,37,High,2715702
+SUP-020,Coastal Adhesives,Poland,91.0,1.91,39,Medium,2534413

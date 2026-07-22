@@ -1,0 +1,91 @@
+product_id,product_name,category,unit_cost_gbp,reorder_point,reorder_qty,primary_supplier_id,shelf_life_days
+PRD-0001,Electronic Item 1,Electronics,53.54,426,1506,SUP-020,
+PRD-0002,Electronic Item 2,Electronics,146.85,759,1679,SUP-009,
+PRD-0003,Electronic Item 3,Electronics,332.62,283,883,SUP-015,
+PRD-0004,Electronic Item 4,Electronics,105.63,521,1336,SUP-017,
+PRD-0005,Electronic Item 5,Electronics,119.1,435,1836,SUP-017,730.0
+PRD-0006,Electronic Item 6,Electronics,128.64,51,841,SUP-005,
+PRD-0007,Electronic Item 7,Electronics,304.78,687,1353,SUP-012,
+PRD-0008,Electronic Item 8,Electronics,265.75,296,1035,SUP-011,
+PRD-0009,Electronic Item 9,Electronics,116.84,343,2527,SUP-005,90.0
+PRD-0010,Electronic Item 10,Electronics,304.39,560,2999,SUP-016,365.0
+PRD-0011,Electronic Item 11,Electronics,154.52,375,2711,SUP-003,90.0
+PRD-0012,Electronic Item 12,Electronics,325.49,452,1569,SUP-003,365.0
+PRD-0013,Electronic Item 13,Electronics,167.88,760,2043,SUP-009,180.0
+PRD-0014,Electronic Item 14,Electronics,186.12,387,840,SUP-011,
+PRD-0015,Electronic Item 15,Electronics,55.18,200,1638,SUP-010,
+PRD-0016,Packaging Item 16,Packaging,317.06,395,823,SUP-020,90.0
+PRD-0017,Packaging Item 17,Packaging,116.7,353,2501,SUP-012,90.0
+PRD-0018,Packaging Item 18,Packaging,423.76,58,1882,SUP-016,365.0
+PRD-0019,Packaging Item 19,Packaging,411.15,103,1896,SUP-020,
+PRD-0020,Packaging Item 20,Packaging,78.25,471,303,SUP-020,90.0
+PRD-0021,Packaging Item 21,Packaging,179.2,522,298,SUP-018,
+PRD-0022,Packaging Item 22,Packaging,263.75,212,1156,SUP-009,
+PRD-0023,Packaging Item 23,Packaging,9.46,447,1500,SUP-016,180.0
+PRD-0024,Packaging Item 24,Packaging,312.1,184,1418,SUP-017,
+PRD-0025,Packaging Item 25,Packaging,260.79,519,1245,SUP-014,90.0
+PRD-0026,Packaging Item 26,Packaging,469.89,612,2685,SUP-008,90.0
+PRD-0027,Packaging Item 27,Packaging,381.67,658,2531,SUP-015,
+PRD-0028,Packaging Item 28,Packaging,94.36,708,746,SUP-017,
+PRD-0029,Packaging Item 29,Packaging,477.39,207,2724,SUP-014,730.0
+PRD-0030,Packaging Item 30,Packaging,178.18,794,1260,SUP-017,90.0
+PRD-0031,Raw Material Item 31,Raw Materials,275.04,749,1192,SUP-020,
+PRD-0032,Raw Material Item 32,Raw Materials,185.34,210,327,SUP-018,90.0
+PRD-0033,Raw Material Item 33,Raw Materials,449.41,619,1546,SUP-008,
+PRD-0034,Raw Material Item 34,Raw Materials,100.91,712,354,SUP-010,365.0
+PRD-0035,Raw Material Item 35,Raw Materials,355.78,442,445,SUP-016,90.0
+PRD-0036,Raw Material Item 36,Raw Materials,142.89,587,2090,SUP-018,365.0
+PRD-0037,Raw Material Item 37,Raw Materials,438.42,555,235,SUP-013,
+PRD-0038,Raw Material Item 38,Raw Materials,34.79,449,2901,SUP-012,365.0
+PRD-0039,Raw Material Item 39,Raw Materials,14.03,403,1033,SUP-019,
+PRD-0040,Raw Material Item 40,Raw Materials,260.84,174,2397,SUP-017,
+PRD-0041,Raw Material Item 41,Raw Materials,394.99,103,2691,SUP-005,90.0
+PRD-0042,Raw Material Item 42,Raw Materials,369.78,669,204,SUP-007,
+PRD-0043,Raw Material Item 43,Raw Materials,25.57,399,246,SUP-003,90.0
+PRD-0044,Raw Material Item 44,Raw Materials,348.74,318,569,SUP-010,
+PRD-0045,Raw Material Item 45,Raw Materials,381.85,653,1281,SUP-005,
+PRD-0046,Fastener Item 46,Fasteners,39.55,176,2131,SUP-001,
+PRD-0047,Fastener Item 47,Fasteners,75.76,145,1341,SUP-016,
+PRD-0048,Fastener Item 48,Fasteners,448.67,321,1412,SUP-007,180.0
+PRD-0049,Fastener Item 49,Fasteners,209.57,296,353,SUP-016,
+PRD-0050,Fastener Item 50,Fasteners,58.38,334,1443,SUP-005,
+PRD-0051,Fastener Item 51,Fasteners,150.03,502,1427,SUP-016,
+PRD-0052,Fastener Item 52,Fasteners,236.38,600,1835,SUP-001,
+PRD-0053,Fastener Item 53,Fasteners,312.17,571,1981,SUP-005,365.0
+PRD-0054,Fastener Item 54,Fasteners,125.82,708,2689,SUP-001,90.0
+PRD-0055,Fastener Item 55,Fasteners,328.56,65,535,SUP-002,
+PRD-0056,Fastener Item 56,Fasteners,281.5,524,1051,SUP-012,
+PRD-0057,Fastener Item 57,Fasteners,309.06,740,1836,SUP-012,
+PRD-0058,Fastener Item 58,Fasteners,461.4,92,484,SUP-013,
+PRD-0059,Fastener Item 59,Fasteners,181.58,302,2746,SUP-018,180.0
+PRD-0060,Fastener Item 60,Fasteners,34.91,654,1825,SUP-002,
+PRD-0061,Textile Item 61,Textiles,238.5,550,1849,SUP-013,730.0
+PRD-0062,Textile Item 62,Textiles,19.58,778,875,SUP-010,
+PRD-0063,Textile Item 63,Textiles,273.23,788,1322,SUP-016,
+PRD-0064,Textile Item 64,Textiles,120.61,145,1887,SUP-005,
+PRD-0065,Textile Item 65,Textiles,326.58,328,2464,SUP-003,
+PRD-0066,Textile Item 66,Textiles,433.3,111,795,SUP-016,
+PRD-0067,Textile Item 67,Textiles,143.43,68,2424,SUP-004,
+PRD-0068,Textile Item 68,Textiles,434.66,125,464,SUP-007,730.0
+PRD-0069,Textile Item 69,Textiles,325.11,613,1050,SUP-015,
+PRD-0070,Textile Item 70,Textiles,44.74,445,1692,SUP-004,730.0
+PRD-0071,Textile Item 71,Textiles,375.2,88,2356,SUP-010,730.0
+PRD-0072,Textile Item 72,Textiles,478.05,683,1356,SUP-003,365.0
+PRD-0073,Textile Item 73,Textiles,168.96,707,950,SUP-012,180.0
+PRD-0074,Textile Item 74,Textiles,401.87,302,1742,SUP-014,180.0
+PRD-0075,Textile Item 75,Textiles,35.67,683,1417,SUP-005,90.0
+PRD-0076,Chemical Item 76,Chemicals,112.56,697,1719,SUP-013,
+PRD-0077,Chemical Item 77,Chemicals,390.29,560,416,SUP-013,180.0
+PRD-0078,Chemical Item 78,Chemicals,181.1,464,2010,SUP-012,90.0
+PRD-0079,Chemical Item 79,Chemicals,204.09,580,238,SUP-003,
+PRD-0080,Chemical Item 80,Chemicals,194.97,687,1281,SUP-020,
+PRD-0081,Chemical Item 81,Chemicals,57.12,410,2158,SUP-001,180.0
+PRD-0082,Chemical Item 82,Chemicals,114.61,554,1414,SUP-017,
+PRD-0083,Chemical Item 83,Chemicals,253.99,166,333,SUP-012,730.0
+PRD-0084,Chemical Item 84,Chemicals,267.24,198,279,SUP-011,730.0
+PRD-0085,Chemical Item 85,Chemicals,122.03,708,1755,SUP-018,
+PRD-0086,Chemical Item 86,Chemicals,104.69,192,1596,SUP-003,730.0
+PRD-0087,Chemical Item 87,Chemicals,22.58,61,1553,SUP-016,365.0
+PRD-0088,Chemical Item 88,Chemicals,219.15,717,572,SUP-008,
+PRD-0089,Chemical Item 89,Chemicals,310.77,697,2945,SUP-018,
+PRD-0090,Chemical Item 90,Chemicals,173.48,789,2146,SUP-017,
