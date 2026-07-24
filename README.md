@@ -11,6 +11,7 @@ a shared synthetic dataset.
 ```
 supply-chain-agent-hackathon/
 ├── README.md
+├── team_task_list.md
 ├── data/                        # shared synthetic supply chain dataset
 │   ├── suppliers.csv
 │   ├── products.csv
